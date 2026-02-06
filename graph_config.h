@@ -1,0 +1,2 @@
+#define NUM_VERTICES 100
+#define NUM_THREADS 2
